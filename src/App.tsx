@@ -6,8 +6,8 @@ import CartPage from "./pages/CartPage";
 import LoginPage from "./pages/LoginPage";
 import PrivateRoute from "./components/routes/PrivateRoute";
 import MainLayout from "./components/layout/MainLayout";
-import Blogs from "./pages/‌‌Blogs";
 import BlogPage from "./pages/BlogPage";
+import Blogs from "./pages/Blogs";
 
 function App() {
   return (

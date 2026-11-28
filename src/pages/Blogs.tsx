@@ -15,10 +15,12 @@ const Blogs = () => {
   }, []);
 
   return (
+    <section className="bg-white text-gray-500 dark:bg-black dark:text-gray-100">
+
     <Container>
-      <div className="grid grid-cols-1 gap-6 p-4 md:grid-cols-2 md:gap-3 xl:grid-cols-12 xl:gap-3 xl:p-6 dark:border-b">
+      <div className="grid grid-cols-1 gap-6 p-4 md:grid-cols-2 md:gap-3 xl:grid-cols-12 xl:gap-3 xl:p-6">
         {blogs.map((item) => (
-          <div className="md:col-span-1 xl:col-span-4 my-1 sm:my-2 shadow-xl">
+          <div className="md:col-span-1 xl:col-span-4 my-1 sm:my-2 shadow-xl ">
             <Link key={item.id} to={`/blogs/${item.id}`}>
               <BlogCard {...item} />
             </Link>
@@ -26,6 +28,7 @@ const Blogs = () => {
         ))}
       </div>
     </Container>
+    </section>
   );
 };
 

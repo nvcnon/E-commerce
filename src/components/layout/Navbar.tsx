@@ -43,8 +43,8 @@ const Navbar = () => {
                 const isActive =
                   item.path === "/store"
                     ? location.pathname === "/store" && !activeCategory
-                    : item.path === "/blog"
-                      ? location.pathname === "/blog"
+                    : item.path === "/blogs"
+                      ? location.pathname === "/blogs"
                       : location.pathname === "/store" &&
                         activeCategory ===
                           new URLSearchParams(item.path.split("?")[1]).get(

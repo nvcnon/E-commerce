@@ -18,25 +18,25 @@ const BlogPage = () => {
       });
   }, [params.id]);
   return (
-    <section className="py-5 px-3">
+    <section className="py-5 px-3 bg-white text-gray-500 dark:bg-black dark:text-gray-300">
       <Container>
         <div>
           <img className="mx-auto my-10 rounded-2xl" src={blog?.img_1} alt="" />
-          <h1 className="text-2xl my-5 font-sans text-mist-700">
+          <h1 className="text-2xl my-5 font-sans">
             {blog?.title_1}
           </h1>
-          <p className="my-5 font-sans text-mist-700">{blog?.paragraph_1}</p>
+          <p className="my-5 font-sans">{blog?.paragraph_1}</p>
 
-          <h1 className="text-2xl my-5 font-sans text-mist-700">
+          <h1 className="text-2xl my-5 font-sans">
             {blog?.title_2}
           </h1>
-          <p className="my-5 font-sans text-mist-700">{blog?.paragraph_2}</p>
+          <p className="my-5 font-sans">{blog?.paragraph_2}</p>
           <img className="mx-auto my-10" src={blog?.img_2} alt="" />
 
-          <h1 className="text-2xl my-5 font-sans text-mist-700">
+          <h1 className="text-2xl my-5 font-sans">
             {blog?.title_3}
           </h1>
-          <p className="my-5 font-sans text-mist-700">{blog?.paragraph_3}</p>
+          <p className="my-5 font-sans">{blog?.paragraph_3}</p>
           <img className="mx-auto my-10" src={blog?.img_3} alt="" />
         </div>
       </Container>
