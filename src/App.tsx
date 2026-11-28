@@ -6,6 +6,8 @@ import CartPage from "./pages/CartPage";
 import LoginPage from "./pages/LoginPage";
 import PrivateRoute from "./components/routes/PrivateRoute";
 import MainLayout from "./components/layout/MainLayout";
+import Blogs from "./pages/‌‌Blogs";
+import BlogPage from "./pages/BlogPage";
 
 function App() {
   return (
@@ -18,6 +20,8 @@ function App() {
           <Route path="/cart" element={<CartPage />} />
         </Route>
         <Route path="/login" element={<LoginPage />} />
+        <Route path="/blogs" element={<Blogs />} />
+        <Route path="/blogs/:id" element={<BlogPage />} />
       </Routes>
     </MainLayout>
   );

@@ -1,5 +1,6 @@
 import axios from "axios";
 import type { Product } from "../types/product";
+import type { Blog } from "../types/blog";
 
 const client = axios.create({
   baseURL: "http://localhost:8000",
@@ -20,5 +21,15 @@ export async function login(username: string) {
     `/users?username=${encodeURIComponent(username)}`,
   );
 
+  return data;
+}
+
+export async function getBlogs() {
+  const { data } = await client("/blogs");
+  return data;
+}
+
+export async function getBlog(id: string): Promise<Blog> {
+  const { data } = await client(`/blogs/${id}`);
   return data;
 }

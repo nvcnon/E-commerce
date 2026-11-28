@@ -22,7 +22,7 @@ const Navbar = () => {
     { title: "مردانه", path: "/store?category=men" },
     { title: "زنانه", path: "/store?category=women" },
     { title: "بچگانه", path: "/store?category=kids" },
-    { title: "وبلاگ", path: "/blog" },
+    { title: "وبلاگ", path: "/blogs" },
   ];
 
   return (

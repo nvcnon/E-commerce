@@ -4,7 +4,7 @@ type ProductCard = Product;
 
 const ProductCard = ({ image1, title, price }: ProductCard) => {
   return (
-    <section className="  dark:border dark:border-mist-800 shadow-xl hover:opacity-95">
+    <section className="dark:border dark:border-mist-800 shadow-xl hover:opacity-95">
       <img src={image1} alt="product" />
       <div className="h-30 my-3 flex justify-between p-3 sm:p-4 lg:p-5">
         <div className="min-w-0">

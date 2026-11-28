@@ -25,8 +25,8 @@ const ProductList = ({ category }: ProductListProps) => {
     <Container>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
         {filteredProducts.map((item) => (
-          <Link to={`/product/${item.id}`}>
-            <ProductCard key={item.id} {...item} />
+          <Link key={item.id} to={`/product/${item.id}`}>
+            <ProductCard {...item} />
           </Link>
         ))}
       </div>
